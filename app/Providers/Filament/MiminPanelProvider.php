@@ -31,6 +31,9 @@ class MiminPanelProvider extends PanelProvider
             ->id('mimin')
             ->path('mimin')
             ->login()
+                ->registration()
+                ->passwordReset()
+                ->profile()
             ->colors([
                 'primary' => Color::Amber,
             ])

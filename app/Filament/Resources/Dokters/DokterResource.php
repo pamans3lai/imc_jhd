@@ -24,6 +24,12 @@ class DokterResource extends Resource
 
     protected static ?string $recordTitleAttribute = 'dokter';
 
+    protected static ?string $navigationLabel = 'Dokter';
+
+    protected static ?string $modelLabel = 'dokter';
+
+    protected static string|\UnitEnum|null $navigationGroup = 'Master Data';
+
     public static function form(Schema $schema): Schema
     {
         return DokterForm::configure($schema);

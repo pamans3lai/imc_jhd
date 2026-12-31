@@ -33,6 +33,12 @@ class FarmasiResource extends Resource
 
     protected static ?string $recordTitleAttribute = 'nama_obat';
 
+    protected static ?string $navigationLabel = 'Farmasi';
+
+    protected static ?string $modelLabel = 'farmasi';
+
+    protected static string|\UnitEnum|null $navigationGroup = 'Master Data';
+
     public static function form(Schema $schema): Schema
     {
         return FarmasiForm::configure($schema);
