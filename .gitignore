@@ -1,0 +1,63 @@
+
+cat << 'EOF' > .gitignore
+
+*.log
+.phpactor.json
+.phpunit.result.cache
+/.codex
+/.cursor/
+/.nova
+/.phpunit.cache
+/.zed
+/auth.json
+/node_modules
+/public/css/filament
+/public/fonts-manifest.dev.json
+/public/fonts/filament
+/public/js/filament
+/vendor
+_ide_helper.php
+Homestead.json
+Homestead.yaml
+/.fleet
+*.sql
+*.zip
+*.tar
+*.tar.gz
+
+# Laravel Core & Dependencies
+/vendor/
+/node_modules/
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/bootstrap/cache/*.php
+
+# Environment & Secrets
+.env
+.env.backup
+.env.production
+.env.*.php
+
+# Docker & Laravel Sail
+docker-compose.override.yml
+.docker/
+
+# Testing & Caches
+/.phpunit.cache
+.phpunit.result.cache
+/.pest
+/coverage
+npm-debug.log
+yarn-error.log
+
+# IDE & OS Files
+/.idea
+/.vscode
+*.iml
+.DS_Store
+Thumbs.db
+EOF
+
